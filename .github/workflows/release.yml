@@ -85,7 +85,7 @@ jobs:
         # toolchain binaries to PATH. Lets `cc-rs`-driven `*-sys` crates
         # compile C code into proper aarch64-musl objects.
         if: matrix.target == 'aarch64-unknown-linux-musl'
-        uses: taiki-e/setup-cross-toolchain-action@12b7ad4acfa95a1476779d6c06699b96ec1691f8  # v1.42.0
+        uses: taiki-e/setup-cross-toolchain-action@926f9eb3af2b3f41b71e29cebb5615c3114be767  # v1.44.0
         with:
           target: aarch64-unknown-linux-musl
       - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0  # v2.9.3
@@ -187,7 +187,7 @@ jobs:
             dist/snmptrap-rs-x86_64-apple-darwin
             dist/snmptrap-rs-aarch64-apple-darwin
       - name: publish release
-        uses: softprops/action-gh-release@8a0cd651e5b2365bd640854a3fa5dfc70e4875f3  # v3.0.4
+        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60  # v3.0.5
         with:
           tag_name: ${{ needs.validate-tag.outputs.tag }}
           files: |
