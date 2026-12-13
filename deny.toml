@@ -24,6 +24,11 @@ wildcards = "deny"
 
 [advisories]
 yanked = "warn"
+ignore = [
+    # chrono is unmaintained and has no fixed version. It is a hard dependency
+    # of rasn, so only a rasn release can drop it. Remove once rasn moves off chrono.
+    { id = "RUSTSEC-2026-0543", reason = "transitive via rasn, no upgrade available" },
+]
 
 [sources]
 unknown-registry = "deny"
