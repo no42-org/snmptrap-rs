@@ -718,7 +718,7 @@ dependencies = [
 
 [[package]]
 name = "snmptrap-rs"
-version = "0.1.8"
+version = "0.1.9"
 dependencies = [
  "aes",
  "anyhow",
