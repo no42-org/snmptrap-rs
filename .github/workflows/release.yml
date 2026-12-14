@@ -85,7 +85,7 @@ jobs:
         # toolchain binaries to PATH. Lets `cc-rs`-driven `*-sys` crates
         # compile C code into proper aarch64-musl objects.
         if: matrix.target == 'aarch64-unknown-linux-musl'
-        uses: taiki-e/setup-cross-toolchain-action@926f9eb3af2b3f41b71e29cebb5615c3114be767  # v1.44.0
+        uses: taiki-e/setup-cross-toolchain-action@badc3f6f9c8610857f621ec458a1507c54bf4484  # v1.44.1
         with:
           target: aarch64-unknown-linux-musl
       - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0  # v2.9.3
